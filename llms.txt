@@ -1,0 +1,12 @@
+# Muhammad Daman Ali
+
+Cybersecurity Enthusiast | Red Team | Developer
+
+Portfolio: https://muhammad-daman-ali.github.io/My-Introduction/
+GitHub: https://github.com/Muhammad-Daman-Ali
+TryHackMe: https://tryhackme.com/p/MuhammadDamanAli
+Hack The Box: https://profile.hackthebox.com/profile/01a2167b-5b2e-72df-9e26-bff55b6c9e1d
+
+Muhammad Daman Ali is focused on Red Team fundamentals, ethical hacking, computer networking, Linux, IT support, practical security labs, and development with Python, C++, HTML, CSS, and JavaScript.
+
+Training includes Cyberster Red Team Internship Batch 03 (in progress), PNY Trainings Cybersecurity Course (in progress), OPSWAT Academy Introduction to Critical Infrastructure Protection, and PNY Trainings Claude AI Coaching and Hands-On Practice.
